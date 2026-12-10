@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-03",
-  "updatedLabel": "Dec 3, 2026",
+  "asOf": "2026-12-10",
+  "updatedLabel": "Dec 10, 2026",
   "verdict": "calm",
   "verdictTitle": "Labor market signals stay calm",
-  "verdictBody": "Continued and initial claims remain near their 2026 lows and the insured unemployment rate is flat at a cyclical low, so none of the three claims-based indicators are approaching their recession thresholds this week.",
+  "verdictBody": "Continued claims fell to their lowest level since late 2023 and initial claims kept easing, while the insured unemployment rate held near its 2026 low — none of the three claims-based indicators are approaching their recession thresholds this week. November payrolls were essentially flat (-6,000), a soft print worth watching, but it sits outside the claims-based indicators this tracker follows.",
   "indicators": [
     {
       "key": "off",
@@ -14,7 +14,7 @@
       "approxPosition": 0.05,
       "status": "calm",
       "statusLabel": "Not triggered",
-      "readout": "The insured unemployment rate has held flat at 1.1% for five straight weeks through November 7, matching its 2026 low, with no sign of climbing toward trigger territory."
+      "readout": "The insured unemployment rate held near its 2026 low at 1.1% for the week of November 21, ticking between 1.1% and 1.2% in recent weeks with no sign of a sustained climb toward the 0.20 trigger."
     },
     {
       "key": "nfe",
@@ -22,10 +22,10 @@
       "sup": "NFE",
       "formula": "Continued claims ÷ nonfarm payrolls",
       "threshold": 0.20,
-      "approxPosition": 0.1,
+      "approxPosition": 0.08,
       "status": "calm",
       "statusLabel": "Not triggered",
-      "readout": "Continued claims eased to 1.697M for the week of November 14, after a brief one-week jump to 1.792M, staying well below the lows needed to approach the threshold against nonfarm payrolls near 161M."
+      "readout": "Continued claims fell to a new 2026 low of 1.661M for the week of November 28 — the lowest since late 2023 — keeping the ratio to nonfarm payrolls (near 161M) well under the 0.20 threshold."
     },
     {
       "key": "ic",
@@ -33,17 +33,37 @@
       "sup": "IC",
       "formula": "Initial claims ÷ nonfarm payrolls",
       "threshold": 0.035,
-      "approxPosition": 0.08,
+      "approxPosition": 0.07,
       "status": "calm",
       "statusLabel": "Not triggered",
-      "readout": "Initial claims fell to 189K for the week of November 21, among the lowest readings of the year and far from the ratio needed to approach the 0.035 trigger against nonfarm payrolls."
+      "readout": "Initial claims eased to 181K for the week of November 28, continuing a multi-week decline, and remain far below the ratio needed to approach the 0.035 trigger against nonfarm payrolls."
     }
   ],
   "stats": [
-    { "label": "Insured Unemployment Rate", "value": "1.1%", "note": "Flat at 2026 low for 5 weeks", "asOf": "week of Nov 7, 2026" },
-    { "label": "Initial Claims", "value": "189K", "note": "Among the lowest readings of 2026", "asOf": "week of Nov 21, 2026" },
-    { "label": "Continued Claims", "value": "1.697M", "note": "Down from a 1.792M one-week spike", "asOf": "week of Nov 14, 2026" },
-    { "label": "Nonfarm Payrolls", "value": "+165K", "note": "Well above 12-month avg of +48K/mo", "asOf": "October 2026" }
+    {
+      "label": "Insured Unemployment Rate",
+      "value": "1.1%",
+      "note": "Essentially flat near 2026 low",
+      "asOf": "week of Nov 21, 2026"
+    },
+    {
+      "label": "Initial Claims",
+      "value": "181K",
+      "note": "Down from 191K and 202K; among lowest of 2026",
+      "asOf": "week of Nov 28, 2026"
+    },
+    {
+      "label": "Continued Claims",
+      "value": "1.661M",
+      "note": "New 2026 low, lowest since late 2023",
+      "asOf": "week of Nov 28, 2026"
+    },
+    {
+      "label": "Nonfarm Payrolls",
+      "value": "-6K",
+      "note": "Essentially flat; well below 12-month avg of +67K/mo",
+      "asOf": "November 2026"
+    }
   ],
   "continuedClaimsSeries": [
     { "date": "2025-11-08", "value": 1974, "note": "Peak — highest since 2021" },
@@ -57,6 +77,7 @@
     { "date": "2026-08-22", "value": 1775 },
     { "date": "2026-08-29", "value": 1774 },
     { "date": "2026-09-05", "value": 1730, "note": "Prior 2026 low" },
-    { "date": "2026-11-14", "value": 1697, "note": "New 2026 low · latest" }
+    { "date": "2026-11-14", "value": 1697 },
+    { "date": "2026-11-28", "value": 1661, "note": "New 2026 low · latest — lowest since 2023" }
   ]
 }
